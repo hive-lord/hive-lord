@@ -22,6 +22,4 @@
 
 <p align="center">
   <a href="https://github.com/hive-lord?tab=repositories">All repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/hive-lord#contribution-activity">Contribution activity</a>
 </p>
