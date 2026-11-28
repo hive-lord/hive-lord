@@ -3,9 +3,18 @@
 </p>
 
 <p align="center">
-  Computer science student specializing in data science. I build machine learning
-  projects in Python and make desktop themes for Omarchy.
+  Computer science student specializing in data science. I build functional systems.
 </p>
+
+## Current interests
+
+```text
+[████████████████████░░]  Data Structures and Algorithms
+[█████████████████░░░░░]  Functional Programming in OCaml
+[███████████████░░░░░░░]  Full-Stack Development with C++
+[█████████████░░░░░░░░░]  Full-Stack Development with Python
+[███████████░░░░░░░░░░░]  Linux Tinkering
+```
 
 ## GitHub analytics
 
